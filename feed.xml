@@ -3,12 +3,37 @@
     <title>Lunática</title>
     <link href="https://lunati.ca/feed.xml" rel="self" />
     <link href="https://lunati.ca" />
-    <updated>2026-09-16T18:51:01+02:00</updated>
+    <updated>2026-12-09T15:14:45+01:00</updated>
     <author>
         <name>Corinna Bülter</name>
     </author>
     <id>https://lunati.ca</id>
 
+    <entry>
+        <title>Carne y Distancia</title>
+        <author>
+            <name>Corinna Bülter</name>
+        </author>
+        <link href="https://lunati.ca/carne-y-distancia.html"/>
+        <id>https://lunati.ca/carne-y-distancia.html</id>
+            <category term="Prosa"/>
+            <category term="Poesía y Duelo"/>
+            <category term="Poesía y Amor"/>
+            <category term="Poesía"/>
+            <category term="Letras"/>
+
+        <updated>2026-12-09T15:12:50+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    navego lento – perdida · alma de un verso en helada – trasplante en constante despedida · ante mirada impenetrante no más que lejana tripulante • si me viera en perspectiva – quizás incluso en retrospectiva – sabría · del destierro de mi deambulo ·&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <pre class="poem">navego lento – perdida · alma de un verso en helada – trasplante en constante despedida · ante mirada impenetrante no más que lejana tripulante • si me viera en perspectiva – quizás incluso en retrospectiva – sabría · del destierro de mi deambulo · lo irracional de mis pasos al buscar · la desesperanza del destino que describo · lo desamparado del tanto campo entre té de camino ~ más no sé – no sé · ignoro el ancho de mi perfil y mi envenenada perspectiva · no visto ni he visto pues deseo y no quiero – anhelo · no reconozco · no sé · no tengo fuero de respirar ni tiempo ni razón ni proclamo sentido al amar – mi alma en cuerpo de creatura salvaje y siniestra – mi coraje en latido de ritmos del ayer · · y su ayer · · y su ayer · · y el ayer antes de existir el ayer · · y del tiempo antes del tiempo existir · latir · latir • latir · · – · · – · · ~</pre>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>No me salvo</title>
         <author>
@@ -376,104 +401,6 @@ y un solo ojo en vez de tres
 quiero pero con estruendo de mí me vengo
 quiero pero este miedo que retengo
 y al final me tengo pero no me tengo.</pre>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>El Color de mi Odio</title>
-        <author>
-            <name>Corinna Bülter</name>
-        </author>
-        <link href="https://lunati.ca/el-color-de-mi-odio.html"/>
-        <id>https://lunati.ca/el-color-de-mi-odio.html</id>
-            <category term="Verso"/>
-            <category term="Poesía y Duelo"/>
-            <category term="Poesía"/>
-            <category term="Letras"/>
-
-        <updated>2025-07-17T14:48:00+02:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Hay momentos en donde ya no puedo más, y me rompo y quiebro y suenan las rodillas y sus huesos, y no puedo más. Hay momentos donde el aire me falta, y el que no falta es denso y pesado, un aire caliente y abrumador&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <pre class="poem">Hay momentos en donde ya no puedo más,
-y me rompo y quiebro y suenan las rodillas y sus huesos,
-y no puedo más.
-
-Hay momentos donde el aire me falta,
-y el que no falta es denso y pesado,
-un aire caliente y abrumador que se condensa bien dentro en los pulmones y no deja salir, 
-y termina ahogando.
-
-Hay momentos donde no puedo seguir,
-no aguanto verme al espejo o escuchar mi voz,
-sentir mi piel o saber de mi existencia,
-hay momentos donde sería más fácil morir,
-
-dejarse caer, hundir sin nada más,
-desaparecer,
-desvanecerse entre las cobijas para nunca más emerger,
-quemarse la memoria, 
-separar cada célula,
-desintegrar el más mínimo resto de aquello que alguna vez llamé yo...
-
-yo
-
-yo
-
-Por qué yo, 
-por qué yo.
-De entre todas las formas existentes de vida posible 
-por qué yo,
-y por qué no.
-
-Si la naturaleza o el azar,
-o un vestigio de absurdo divino
-alguna vez decidió entretenerse con un drama de penuria burdamente doloroso,
-una novela romántica sin amor,
-una aventura cósmica sin ciencia ficción,
-un soneto de lamento tardío y eterno,
-aquella canción para llorar,
-entonces por qué no.
-
-Pedazo de mierda maldito que se regocija ajena ante mi memoria,
-pero no más puedo hacer,
-no más puedo cambiar,
-la predestinación involuntaria de una hoja de personaje maldita está calcada en cada fibra y partícula de mi ser.
-
-No puedo más que ser
-aquella figura perdida en un paraje perdido
-con sueños y soluciones igualmente perdidas.
-No puedo más que fingir
-y mover
-y pretender que danzo - cuando caigo
-y pretender que canto - cuando llanto
-y pretender que río - cuando duelo
-y pretender que vivo - cuando pudro
-
-qué más puedo hacer.
-
-Tampoco es como si fuera nuevo.
-Aquel dolor y odio interno,
-aquella falta de aceptación a lo que llamo yo
-y el resentimiento que vibra cada que me recuerdo,
-no es nueva,
-sólo ha cambiado de color,
-de nombre,
-de rostro.
-
-Y así como cambió seguro volverá a cambiar.
-Este maldito duelo puede que termine,
-pero entonces surgirá otro peor
-y otro peor
-y otro peor...
-
-La pregunta más bien sería
-qué terminará primero
-este duelo - o yo.</pre>
             ]]>
         </content>
     </entry>

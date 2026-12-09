@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://lunati.ca/carne-y-distancia.html",
+            "url": "https://lunati.ca/carne-y-distancia.html",
+            "title": "Carne y Distancia",
+            "summary": "navego lento – perdida · alma de un verso en helada – trasplante en constante despedida · ante mirada impenetrante no más que lejana tripulante • si me viera en perspectiva – quizás incluso en retrospectiva – sabría · del destierro de mi deambulo ·&hellip;",
+            "content_html": "<pre class=\"poem\">navego lento – perdida · alma de un verso en helada – trasplante en constante despedida · ante mirada impenetrante no más que lejana tripulante • si me viera en perspectiva – quizás incluso en retrospectiva – sabría · del destierro de mi deambulo · lo irracional de mis pasos al buscar · la desesperanza del destino que describo · lo desamparado del tanto campo entre té de camino ~ más no sé – no sé · ignoro el ancho de mi perfil y mi envenenada perspectiva · no visto ni he visto pues deseo y no quiero – anhelo · no reconozco · no sé · no tengo fuero de respirar ni tiempo ni razón ni proclamo sentido al amar – mi alma en cuerpo de creatura salvaje y siniestra – mi coraje en latido de ritmos del ayer · · y su ayer · · y su ayer · · y el ayer antes de existir el ayer · · y del tiempo antes del tiempo existir · latir · latir • latir · · – · · – · · ~</pre>",
+            "author": {
+                "name": "Corinna Bülter"
+            },
+            "tags": [
+                   "Prosa",
+                   "Poesía y Duelo",
+                   "Poesía y Amor",
+                   "Poesía",
+                   "Letras"
+            ],
+            "date_published": "2026-12-09T15:12:50+01:00",
+            "date_modified": "2026-12-09T15:14:45+01:00"
+        },
+        {
             "id": "https://lunati.ca/no-me-salvo.html",
             "url": "https://lunati.ca/no-me-salvo.html",
             "title": "No me salvo",
@@ -174,24 +193,6 @@
             ],
             "date_published": "2025-07-17T14:49:00+02:00",
             "date_modified": "2026-04-05T16:25:55+02:00"
-        },
-        {
-            "id": "https://lunati.ca/el-color-de-mi-odio.html",
-            "url": "https://lunati.ca/el-color-de-mi-odio.html",
-            "title": "El Color de mi Odio",
-            "summary": "Hay momentos en donde ya no puedo más, y me rompo y quiebro y suenan las rodillas y sus huesos, y no puedo más. Hay momentos donde el aire me falta, y el que no falta es denso y pesado, un aire caliente y abrumador&hellip;",
-            "content_html": "<pre class=\"poem\">Hay momentos en donde ya no puedo más,\ny me rompo y quiebro y suenan las rodillas y sus huesos,\ny no puedo más.\n\nHay momentos donde el aire me falta,\ny el que no falta es denso y pesado,\nun aire caliente y abrumador que se condensa bien dentro en los pulmones y no deja salir, \ny termina ahogando.\n\nHay momentos donde no puedo seguir,\nno aguanto verme al espejo o escuchar mi voz,\nsentir mi piel o saber de mi existencia,\nhay momentos donde sería más fácil morir,\n\ndejarse caer, hundir sin nada más,\ndesaparecer,\ndesvanecerse entre las cobijas para nunca más emerger,\nquemarse la memoria, \nseparar cada célula,\ndesintegrar el más mínimo resto de aquello que alguna vez llamé yo...\n\nyo\n\nyo\n\nPor qué yo, \npor qué yo.\nDe entre todas las formas existentes de vida posible \npor qué yo,\ny por qué no.\n\nSi la naturaleza o el azar,\no un vestigio de absurdo divino\nalguna vez decidió entretenerse con un drama de penuria burdamente doloroso,\nuna novela romántica sin amor,\nuna aventura cósmica sin ciencia ficción,\nun soneto de lamento tardío y eterno,\naquella canción para llorar,\nentonces por qué no.\n\nPedazo de mierda maldito que se regocija ajena ante mi memoria,\npero no más puedo hacer,\nno más puedo cambiar,\nla predestinación involuntaria de una hoja de personaje maldita está calcada en cada fibra y partícula de mi ser.\n\nNo puedo más que ser\naquella figura perdida en un paraje perdido\ncon sueños y soluciones igualmente perdidas.\nNo puedo más que fingir\ny mover\ny pretender que danzo - cuando caigo\ny pretender que canto - cuando llanto\ny pretender que río - cuando duelo\ny pretender que vivo - cuando pudro\n\nqué más puedo hacer.\n\nTampoco es como si fuera nuevo.\nAquel dolor y odio interno,\naquella falta de aceptación a lo que llamo yo\ny el resentimiento que vibra cada que me recuerdo,\nno es nueva,\nsólo ha cambiado de color,\nde nombre,\nde rostro.\n\nY así como cambió seguro volverá a cambiar.\nEste maldito duelo puede que termine,\npero entonces surgirá otro peor\ny otro peor\ny otro peor...\n\nLa pregunta más bien sería\nqué terminará primero\neste duelo - o yo.</pre>",
-            "author": {
-                "name": "Corinna Bülter"
-            },
-            "tags": [
-                   "Verso",
-                   "Poesía y Duelo",
-                   "Poesía",
-                   "Letras"
-            ],
-            "date_published": "2025-07-17T14:48:00+02:00",
-            "date_modified": "2026-04-05T14:49:24+02:00"
         }
     ]
 }
